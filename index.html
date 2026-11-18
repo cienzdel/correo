@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Correo de la Universidad: adiós al boletín diario</title>
+<meta name="description" content="Cómo quitar el «Boletín informativo diario» de tu bandeja de entrada con un filtro (Gmail, mail.unizar.es, Thunderbird, Outlook) y qué hacer si no te llega ningún correo a Gmail. Consejo de Estudiantes de la Facultad de Ciencias, Universidad de Zaragoza.">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header class="cabecera">
+  <div class="envoltorio">
+    <a href="https://cienzdel.unizar.es/" target="_top"><img src="logo_consejo.svg" alt="Consejo de Estudiantes de Ciencias" width="123" height="46"></a>
+    <p>Consejo de Estudiantes<br>Facultad de Ciencias · Universidad de Zaragoza</p>
+  </div>
+</header>
+
+<main class="envoltorio">
+
+<h1>Adiós al boletín diario en tu bandeja</h1>
+<p class="entradilla">Cada día laborable llega a tu correo de la Universidad el «Boletín informativo diario». Con un filtro deja de aparecer en «Recibidos», pero no se borra: lo tienes guardado por si algún día lo quieres leer. Se tarda un par de minutos y solo hay que hacerlo una vez.</p>
+
+<p><strong>¿Dónde lees el correo de la Universidad?</strong></p>
+<nav class="selector" aria-label="Elige dónde lees el correo">
+  <a href="#importar"><strong>Gmail en el ordenador</strong><span>Lo más habitual: tu NIP@unizar.es en Gmail</span></a>
+  <a href="#movil"><strong>Gmail en el móvil</strong><span>La app no crea filtros: te contamos cómo</span></a>
+  <a href="#mail-unizar"><strong>mail.unizar.es</strong><span>El buzón web de la Universidad</span></a>
+  <a href="#otros"><strong>Thunderbird, Outlook u otra app</strong><span>O si lo desvías a otra cuenta</span></a>
+  <a href="#no-llega"><strong>No me llega nada a Gmail</strong><span>La cuenta existe, pero está vacía</span></a>
+</nav>
+
+<!-- ============================================================ -->
+<section class="bloque" id="importar">
+  <h2>Gmail: importa el filtro ya hecho <span class="recomendado">Lo más rápido</span></h2>
+  <p>Descarga el archivo del filtro e impórtalo en Gmail. No hay que escribir nada.</p>
+
+  <ol class="pasos">
+    <li>
+      <strong>Descarga el filtro.</strong> El recomendado lo saca de «Recibidos» y lo deja guardado. Si prefieres otra cosa, mira <a href="#que-hace">qué hace cada uno</a>.
+      <div class="botones">
+        <a class="boton principal" href="filtros/boletin_archivar.xml" download>Descargar filtro <small>(archivar)</small></a>
+        <a class="boton" href="filtros/boletin_archivar_leido.xml" download>Archivar y marcar leído</a>
+        <a class="boton" href="filtros/boletin_etiqueta.xml" download>Con etiqueta</a>
+        <a class="boton" href="filtros/boletin_eliminar.xml" download>Eliminar</a>
+      </div>
+    </li>
+    <li>
+      <strong>Abre los filtros de Gmail</strong> con la cuenta de la Universidad (en el ordenador).
+      <div class="cuenta">
+        <label for="nip">Tu NIP <span class="nota">(opcional)</span></label>
+        <input id="nip" inputmode="numeric" autocomplete="off" placeholder="123456" maxlength="8" pattern="[0-9]*">
+        <a class="boton" id="enlace-filtros" href="https://mail.google.com/mail/#settings/filters" target="_blank" rel="noopener">Abrir «Filtros y direcciones bloqueadas»</a>
+      </div>
+      <p class="nota">El NIP solo sirve para que Gmail abra tu cuenta @unizar.es si tienes varias. No sale de esta página ni se guarda. Si se abre otra cuenta, cámbiala con tu foto de perfil, arriba a la derecha.</p>
+    </li>
+    <li>Abajo del todo, pulsa <strong>«Importar filtros»</strong>, elige el archivo que has descargado y pulsa <strong>«Abrir archivo»</strong>.</li>
+    <li>Marca la casilla para <strong>aplicar el filtro también a los correos que ya tienes</strong> y pulsa <strong>«Crear filtros»</strong>. ¡Listo! Los boletines que ya tenías desaparecen de «Recibidos» y los nuevos ya no llegarán ahí.</li>
+  </ol>
+</section>
+
+<!-- ============================================================ -->
+<section class="bloque" id="a-mano">
+  <h2>Gmail: crea el filtro a mano</h2>
+  <p>Si no puedes descargar archivos o prefieres verlo paso a paso. Cada dato tiene su botón para copiarlo.</p>
+
+  <ol class="pasos">
+    <li>En Gmail, en el ordenador, pulsa el <strong>engranaje</strong> de arriba a la derecha.
+      <img class="estrecha" src="img/paso1_engranaje.png" alt="Barra superior de Gmail con una flecha que señala el engranaje de ajustes" width="396" height="110" loading="lazy"></li>
+    <li>Pulsa <strong>«Ver todos los ajustes»</strong>.
+      <img class="estrecha" src="img/paso2_ajustes.png" alt="Panel de ajustes rápidos de Gmail con una flecha que señala «Ver todos los ajustes»" width="390" height="169" loading="lazy"></li>
+    <li>Ve a la pestaña <strong>«Filtros y direcciones bloqueadas»</strong>. <span class="nota">(Puedes saltarte los pasos 1 a 3 con el <a href="#importar">botón de arriba</a>).</span>
+      <img src="img/paso3_pestana.png" alt="Pestañas de la configuración de Gmail con «Filtros y direcciones bloqueadas» recuadrada" width="557" height="206" loading="lazy"></li>
+    <li>Pulsa <strong>«Crear un filtro»</strong> (está debajo de la lista de filtros, que puede estar vacía).</li>
+    <li>Rellena estos dos campos y deja el resto en blanco:
+      <div class="campos">
+        <div class="campo"><span class="nombre">De</span><span class="valor">comunica@unizar.es</span><button class="copiar" type="button" data-copiar="comunica@unizar.es">Copiar</button></div>
+        <div class="campo"><span class="nombre">Asunto</span><span class="valor">Boletín informativo diario</span><button class="copiar" type="button" data-copiar="Boletín informativo diario">Copiar</button></div>
+        <div class="campo"><span class="nombre">Para <small>opcional</small></span><span class="valor">est.unizar@listas.unizar.es</span><button class="copiar" type="button" data-copiar="est.unizar@listas.unizar.es">Copiar</button></div>
+      </div>
+      <p class="nota">El campo «Para» no hace falta: con «De» y «Asunto» basta, y así el filtro también funciona si recibes el boletín por otra lista (por ejemplo, si además eres PDI o PAS).</p>
+      <img class="media" src="img/paso5_criterios.png" alt="Formulario de búsqueda de Gmail con De: comunica@unizar.es, Para: est.unizar@listas.unizar.es y Asunto: Boletín informativo diario" width="741" height="419" loading="lazy"></li>
+    <li>Pulsa <strong>«Crear filtro»</strong> y marca:
+      <ul>
+        <li><strong>«Saltar Recibidos (Archivarlo)»</strong></li>
+        <li><strong>«Aplicar el filtro también a las conversaciones que cumplan los criterios»</strong>, para que se vayan también los que ya tienes.</li>
+      </ul>
+      Si quieres, añade alguna de las <a href="#que-hace">otras opciones</a>.
+      <img class="media" src="img/paso6_acciones.png" alt="Opciones del filtro de Gmail con «Saltar Recibidos (Archivarlo)» y «Aplicar el filtro también a las conversaciones que cumplan los criterios» marcadas" width="721" height="541" loading="lazy"></li>
+    <li>Pulsa otra vez <strong>«Crear filtro»</strong>. ¡Listo!</li>
+  </ol>
+
+  <h3 id="desde-un-boletin">Otro atajo: desde un boletín</h3>
+  <p>Abre cualquier boletín, pulsa los <strong>tres puntos</strong> (⋮) de arriba a la derecha del mensaje y elige <strong>«Filtrar mensajes como este»</strong>. Gmail rellena el campo «De»; añade el asunto (botón «Copiar» de arriba) y sigue desde el paso 6.</p>
+
+  <h3>O con una búsqueda</h3>
+  <p>Pega esto en la barra «Buscar en el correo», pulsa el icono de opciones de búsqueda (a la derecha de la barra) y después «Crear filtro»:</p>
+  <div class="campos">
+    <div class="campo"><span class="nombre">Búsqueda</span><span class="valor">from:comunica@unizar.es subject:"Boletín informativo diario"</span><button class="copiar" type="button" data-copiar='from:comunica@unizar.es subject:"Boletín informativo diario"'>Copiar</button></div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<section class="bloque" id="que-hace">
+  <h2>¿Qué hace cada opción?</h2>
+  <table class="opciones">
+    <thead><tr><th>Filtro</th><th>Qué pasa con el boletín</th><th>Archivo</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Archivar</strong> (recomendado)</td><td>No aparece en «Recibidos», pero sigue en «Todos» y en las búsquedas. Si no lo abres, cuenta como no leído en «Todos».</td><td><a href="filtros/boletin_archivar.xml" download>boletin_archivar.xml</a></td></tr>
+      <tr><td><strong>Archivar y marcar leído</strong></td><td>Igual, y además no suma como «no leído» en ningún sitio.</td><td><a href="filtros/boletin_archivar_leido.xml" download>boletin_archivar_leido.xml</a></td></tr>
+      <tr><td><strong>Con etiqueta</strong></td><td>Archiva, marca leído y lo deja en la etiqueta «Boletín Unizar», en el menú de la izquierda, para leerlo cuando quieras.</td><td><a href="filtros/boletin_etiqueta.xml" download>boletin_etiqueta.xml</a></td></tr>
+      <tr><td><strong>Eliminar</strong></td><td>Va directo a la papelera, que Gmail vacía a los 30 días. Solo si tienes claro que no lo vas a leer nunca.</td><td><a href="filtros/boletin_eliminar.xml" download>boletin_eliminar.xml</a></td></tr>
+    </tbody>
+  </table>
+  <p class="nota">«No marcar nunca como importante» o «No marcar nunca como spam» se pueden añadir, pero no hacen falta.</p>
+</section>
+
+<!-- ============================================================ -->
+<section class="bloque" id="movil">
+  <h2>Gmail en el móvil</h2>
+  <p>La app de Gmail no permite crear filtros. Pero un filtro creado una vez vale para todos tus dispositivos, así que basta con hacerlo una vez desde:</p>
+  <ul>
+    <li><strong>Un ordenador</strong>, siguiendo cualquiera de las opciones de arriba.</li>
+    <li><strong>El navegador del móvil</strong>: abre <a href="https://mail.google.com/" target="_blank" rel="noopener">mail.google.com</a> y pide la versión de ordenador (en Chrome: menú ⋮ › «Sitio de escritorio»; en Safari: «aA» › «Solicitar sitio web de escritorio»). La versión de ordenador se ve pequeña, pero tiene el engranaje y los ajustes de los pasos de arriba.</li>
+  </ul>
+</section>
+
+<!-- ============================================================ -->
+<section class="bloque" id="mail-unizar">
+  <h2>Si lees el correo en mail.unizar.es</h2>
+  <p>El buzón web de la Universidad (<a href="https://mail.unizar.es/" target="_blank" rel="noopener">mail.unizar.es</a>) es el que se usa si no has pasado tu correo a Google. Dos cosas que conviene saber:</p>
+  <div class="aviso ambar">
+    <p><strong>Los mensajes de «Entrada» caducan.</strong> Según el <a href="https://sicuz.unizar.es/correo-y-colaboracion/correo-electronico/caracter%C3%ADsticas-del-servicio-de-correo-electronico" target="_blank" rel="noopener">Servicio de Informática</a>, los que tienen más de 30 días pasan solos a la carpeta «Caducados», y 30 días después se borran. Lo que quieras conservar, muévelo a una carpeta tuya. El boletín, por tanto, acaba desapareciendo solo, pero todo lo demás también.</p>
+  </div>
+  <ul>
+    <li><strong>Filtros:</strong> si en «Ajustes» te aparece el apartado «Filtros», crea uno con «De» que contenga <code>comunica@unizar.es</code> y «Asunto» que contenga <code>Boletín informativo diario</code>, y como acción «Mover mensaje a» una carpeta (por ejemplo, «Boletín»). Si no te aparece, usa un programa de correo (<a href="#otros">siguiente apartado</a>).</li>
+    <li><strong>Lo más práctico</strong> suele ser pasar el correo a Gmail, donde no caduca y puedes usar el filtro de arriba: mira <a href="#no-llega">cómo hacerlo</a>.</li>
+  </ul>
+</section>
+
+<!-- ============================================================ -->
+<section class="bloque" id="otros">
+  <h2>Thunderbird, Outlook y otras cuentas</h2>
+  <p>En todos los casos el criterio es el mismo: remitente <code>comunica@unizar.es</code> y asunto que contiene <code>Boletín informativo diario</code>.</p>
+
+  <h3>Thunderbird</h3>
+  <ol>
+    <li>Menú ☰ › <strong>«Herramientas» › «Filtros de mensajes»</strong>, elige tu cuenta de la Universidad y pulsa <strong>«Nuevo…»</strong>.</li>
+    <li>Ponle un nombre, marca <strong>«Cumplir todas las condiciones»</strong> y añade: «De» contiene <code>comunica@unizar.es</code>; «Asunto» contiene <code>Boletín informativo diario</code>.</li>
+    <li>Acción: <strong>«Mover mensaje a»</strong> una carpeta (o «Archivo»), y si quieres también «Marcar como leído».</li>
+    <li>Acepta y, para los que ya tienes, pulsa <strong>«Ejecutar ahora»</strong>.</li>
+  </ol>
+
+  <h3>Outlook (si desvías tu correo a Hotmail u Outlook.com)</h3>
+  <ol>
+    <li><strong>Configuración</strong> (engranaje) › <strong>«Correo» › «Reglas» › «Agregar nueva regla»</strong>.</li>
+    <li>Condiciones: «De» <code>comunica@unizar.es</code> y «El asunto incluye» <code>Boletín informativo diario</code>.</li>
+    <li>Acción: <strong>«Mover a»</strong> la carpeta «Archivo» (o la que quieras). Marca «Ejecutar esta regla ahora» y guarda.</li>
+  </ol>
+
+  <h3>Si desvías el correo a un Gmail personal</h3>
+  <p>El boletín llega igual, con el mismo remitente y asunto, así que el <a href="#importar">filtro de Gmail</a> funciona tal cual. Créalo en la cuenta donde lo lees.</p>
+</section>
+
+<!-- ============================================================ -->
+<section class="bloque" id="no-llega">
+  <h2>No me llega ningún correo a Gmail</h2>
+  <p>Puedes entrar en Gmail con tu <code>NIP@unizar.es</code>, pero la bandeja está vacía o no te llegan los avisos de Moodle, Secretaría o el profesorado. Es un caso muy común y tiene arreglo rápido.</p>
+  <p><strong>Por qué pasa:</strong> en la Universidad, tu cuenta de Google y tu buzón de correo son dos cosas distintas. Aunque la cuenta de Google exista y esté activa, el correo se sigue entregando en el buzón de la Universidad (<a href="https://mail.unizar.es/" target="_blank" rel="noopener">mail.unizar.es</a>) hasta que pides que se entregue en Google.</p>
+
+  <ol class="pasos">
+    <li>Entra en <a href="https://portalcorreo.unizar.es/" target="_blank" rel="noopener"><strong>portalcorreo.unizar.es</strong></a> con tu NIP y tu contraseña administrativa (la de la Secretaría Virtual).</li>
+    <li>Si te sale <strong>«Activación cuenta en Google Workspace»</strong>, pulsa «Activar cuenta en Google» y crea la contraseña en «Contraseña Google Workspace». Si ya entras en Gmail, esto ya lo tienes.</li>
+    <li>Ve a la sección <strong>«Desvío de correo»</strong> («Desviar mensajes») y marca <strong>«Entregar en Google»</strong>.</li>
+    <li>Desde ese momento, el correo nuevo te llega a Gmail. Ya puedes <a href="#importar">crear el filtro del boletín</a>.</li>
+  </ol>
+
+  <div class="aviso ambar">
+    <p><strong>Lo que te llegó antes se queda en mail.unizar.es</strong>, y allí los mensajes de más de 30 días <a href="#mail-unizar">caducan</a>. Entra antes de que se borren y guarda o reenvíate lo que necesites.</p>
+  </div>
+  <p class="nota">Explicado por la Universidad: <a href="https://fcst.unizar.es/sites/fcst/files/users/sociales/Secretar%C3%ADa/infografia_contrasenas_unizar.pdf" target="_blank" rel="noopener">infografía «Activar e-mail y contraseñas Unizar»</a> y <a href="https://sicuz.unizar.es/correo-y-colaboracion/correo-electronico/correo-electronico-inicio" target="_blank" rel="noopener">correo electrónico en el Servicio de Informática</a>. Si algo no funciona, abre una incidencia en el <a href="https://cau.unizar.es/" target="_blank" rel="noopener">Centro de Atención a Usuarios (CAU)</a>.</p>
+</section>
+
+<!-- ============================================================ -->
+<section class="bloque" id="preguntas">
+  <h2>Preguntas frecuentes</h2>
+
+  <details>
+    <summary>¿Me voy a perder algo importante?</summary>
+    <div><p>No. El filtro solo afecta a los correos que manda <code>comunica@unizar.es</code> con el asunto «Boletín informativo diario». Los avisos de la Facultad, de Secretaría, del profesorado, de Moodle o del Consejo de Estudiantes te siguen llegando a «Recibidos» como siempre.</p></div>
+  </details>
+
+  <details>
+    <summary>¿Dónde están los boletines si un día quiero leer uno?</summary>
+    <div>
+      <p>Con «Archivar», en la carpeta «Todos» de Gmail (en el menú de la izquierda, dentro de «Más»). Con el filtro «Con etiqueta», en «Boletín Unizar». También puedes buscarlos:</p>
+      <div class="botones"><a class="boton" id="enlace-buscar" href="https://mail.google.com/mail/#search/from%3Acomunica%40unizar.es+subject%3A%22Bolet%C3%ADn+informativo+diario%22" target="_blank" rel="noopener">Ver mis boletines en Gmail</a></div>
+    </div>
+  </details>
+
+  <details>
+    <summary>¿Por qué no filtrar todos los correos de la lista de estudiantes?</summary>
+    <div><p>Porque por la lista <code>est.unizar@listas.unizar.es</code> llegan también otros avisos generales de la Universidad. El filtro está pensado para quitar solo el boletín.</p></div>
+  </details>
+
+  <details>
+    <summary>¿Puedo darme de baja de la lista?</summary>
+    <div><p>No te lo recomendamos: es la vía por la que la Universidad escribe a todo el estudiantado. El filtro consigue lo mismo sin perder nada y se deshace en un momento.</p></div>
+  </details>
+
+  <details>
+    <summary>He creado el filtro y sigo viendo boletines</summary>
+    <div>
+      <ul>
+        <li>Revisa que el remitente y el asunto estén bien escritos (mejor con los botones «Copiar»).</li>
+        <li>Si los que ya tenías siguen ahí, no marcaste «Aplicar el filtro también a las conversaciones…». Edita el filtro, márcalo y guarda.</li>
+        <li>Comprueba que lo creaste en la cuenta donde lees el correo de la Universidad, no en otra.</li>
+        <li>Si aun así no va, puede que la Universidad haya cambiado el asunto. Escríbenos a <a href="mailto:cienzdel@unizar.es">cienzdel@unizar.es</a> y actualizamos la guía.</li>
+      </ul>
+    </div>
+  </details>
+
+  <details>
+    <summary>¿Cómo quito el filtro?</summary>
+    <div><p>Engranaje › «Ver todos los ajustes» › «Filtros y direcciones bloqueadas», marca el filtro y pulsa «Eliminar». Los boletines nuevos volverán a llegar a «Recibidos»; los ya archivados siguen en «Todos».</p></div>
+  </details>
+
+  <details>
+    <summary>¿Sirve si también soy PDI o PAS?</summary>
+    <div><p>Sí. El boletín del personal sale del mismo remitente y con el mismo asunto, y el filtro descargable no mira a qué lista va, así que los quita todos.</p></div>
+  </details>
+</section>
+
+</main>
+
+<footer class="pie envoltorio">
+  <p>Consejo de Estudiantes de la Facultad de Ciencias · <a href="mailto:cienzdel@unizar.es">cienzdel@unizar.es</a> · <a href="https://cienzdel.unizar.es/" target="_top">cienzdel.unizar.es</a></p>
+  <p>Revisado el 18/11/2026. Los nombres de menús pueden cambiar si Google o la Universidad modifican sus páginas.</p>
+</footer>
+
+<div class="tostada" id="tostada" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  "use strict";
+  var tostada = document.getElementById("tostada");
+  var temporizador;
+  function avisar(texto) {
+    tostada.textContent = texto;
+    tostada.classList.add("visible");
+    clearTimeout(temporizador);
+    temporizador = setTimeout(function () { tostada.classList.remove("visible"); }, 1800);
+  }
+
+  // Copiar al portapapeles. Dentro de un iframe sin permiso «clipboard-write»
+  // la API moderna falla, así que se recurre a execCommand.
+  function copiarConSeleccion(texto) {
+    var area = document.createElement("textarea");
+    area.value = texto;
+    area.setAttribute("readonly", "");
+    area.style.position = "fixed";
+    area.style.opacity = "0";
+    document.body.appendChild(area);
+    area.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    document.body.removeChild(area);
+    return ok;
+  }
+  function copiar(texto) {
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(texto).then(function () { return true; },
+        function () { return copiarConSeleccion(texto); });
+    }
+    return Promise.resolve(copiarConSeleccion(texto));
+  }
+  document.querySelectorAll("[data-copiar]").forEach(function (boton) {
+    boton.addEventListener("click", function () {
+      copiar(boton.getAttribute("data-copiar")).then(function (ok) {
+        if (ok) {
+          boton.textContent = "Copiado";
+          boton.classList.add("hecho");
+          avisar("Copiado: " + boton.getAttribute("data-copiar"));
+          setTimeout(function () { boton.textContent = "Copiar"; boton.classList.remove("hecho"); }, 1800);
+        } else {
+          avisar("No se ha podido copiar: selecciónalo y cópialo a mano");
+        }
+      });
+    });
+  });
+
+  // Enlaces a Gmail con la cuenta NIP@unizar.es, si se escribe el NIP.
+  var nip = document.getElementById("nip");
+  var enlaces = [
+    { el: document.getElementById("enlace-filtros"), hash: "#settings/filters" },
+    { el: document.getElementById("enlace-buscar"), hash: "#search/from%3Acomunica%40unizar.es+subject%3A%22Bolet%C3%ADn+informativo+diario%22" }
+  ];
+  function actualizar() {
+    var valor = nip.value.replace(/\D/g, "");
+    if (valor !== nip.value) nip.value = valor;
+    var base = "https://mail.google.com/mail/" + (valor ? "?authuser=" + encodeURIComponent(valor + "@unizar.es") : "");
+    enlaces.forEach(function (e) { if (e.el) e.el.href = base + e.hash; });
+  }
+  nip.addEventListener("input", actualizar);
+  actualizar();
+})();
+</script>
+</body>
+</html>
