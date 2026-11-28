@@ -1,6 +1,6 @@
 /* Guía del correo de la Universidad. Solo tema claro: se incrusta en cienzdel.unizar.es, que es claro. */
 :root {
-  --azul: #223d71;
+  --azul: #122562;
   --azul-claro: #e9edf7;
   --rojo: #ee2722;
   --texto: #1d2230;
@@ -45,7 +45,7 @@ h3 { font-size: 1.05rem; margin: 22px 0 6px; }
   border: 1px solid var(--borde); border-radius: 10px; padding: 12px 14px; line-height: 1.35;
   transition: border-color .15s, box-shadow .15s;
 }
-.selector a:hover { border-color: var(--azul); box-shadow: 0 2px 8px rgba(34, 61, 113, .12); }
+.selector a:hover { border-color: var(--azul); box-shadow: 0 2px 8px rgba(18, 37, 98, .12); }
 .selector strong { display: block; color: var(--azul); }
 .selector span { font-size: .9rem; color: var(--suave); }
 
