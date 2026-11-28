@@ -14,7 +14,7 @@ https://cienzdel.github.io/correo/ e incrustada con un iframe en
 - `img/`: capturas de Gmail del tutorial original en PDF.
 
 Si cambia el asunto del boletín, hay que tocar los cuatro XML, `index.html` (botones y enlace de búsqueda)
-y el póster en LaTeX (`Cienzdel/Boletin/boletin_poster.tex`).
+y el póster en LaTeX (`Cienzdel/07_Web_y_comunicacion/Boletin/boletin_poster.tex`).
 
 Comprobado el 18/11/2026 con las cabeceras reales: `From: iUnizar <comunica@unizar.es>`,
 `To: est.unizar@listas.unizar.es`, `Subject: [Est.unizar] Boletín informativo diario, DD-MM-AAAA`
